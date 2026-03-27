@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="9b4e3dad-c193-40ae-895a-6596a85d3c99" name="更改" comment="">
+      <change afterPath="$PROJECT_DIR$/../../ceshi/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../ceshi/project/readyceshi.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/CW.ui" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/CW.ui" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/Icontrol.ui" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/Icontrol.ui" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/Icontrol1.ui" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/Icontrol1.ui" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/Vcontrol.ui" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/Vcontrol.ui" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/Vcontrol1.ui" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/Vcontrol1.ui" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/config3.ui" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/config3.ui" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/config4.ui" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/config4.ui" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/config5.ui" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/config5.ui" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/config6.ui" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/config6.ui" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/config7.ui" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/config7.ui" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/config8.ui" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/config8.ui" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/config9.ui" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/config9.ui" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/dyna.ui" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/dyna.ui" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/fix.ui" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/fix.ui" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/list.ui" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/list.ui" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/meansure.ui" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/meansure.ui" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/ocp_ovp.ui" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/ocp_ovp.ui" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/text2.ui" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/text2.ui" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/untitled.ui" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/untitled.ui" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/user_ parameter.ui" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/user_ parameter.ui" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/user_function.ui" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/UIprogram/user_function.ui" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_Icontrol1_interface.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_Icontrol1_interface.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_Icontrol_interface.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_Icontrol_interface.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_Main_interface.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_Main_interface.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_V_control1_interface.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_V_control1_interface.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_V_control_interface.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_V_control_interface.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_config3.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_config3.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_config4.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_config4.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_config5.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_config5.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_config6.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_config6.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_config7.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_config7.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_config8.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_config8.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_config9.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_config9.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_cw.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_cw.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_dyna.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_dyna.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_fix.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_fix.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_list.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_list.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_meansure.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_meansure.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_ocp_ovp_interface.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_ocp_ovp_interface.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_text2.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_text2.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_user_function.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_user_function.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_user_program.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/interface_Py/ui_user_program.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/Icontrol_login.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/Icontrol_login.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/Icontrol_one_login.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/Icontrol_one_login.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/Vcontrol_login.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/Vcontrol_login.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/Vcontrol_one_login.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/Vcontrol_one_login.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/ceshi.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/ceshi.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/config3.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/config3.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/config4.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/config4.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/config5.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/config5.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/config6.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/config6.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/config7.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/config7.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/config8.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/config8.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/config9.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/config9.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/cw.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/cw.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/dyna.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/dyna.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/fix.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/fix.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/list.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/list.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/meansure.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/meansure.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/mywidge_login.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/mywidge_login.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/ocp_ovp.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/ocp_ovp.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/text2.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/text2.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/user_function_login.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/user_function_login.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/user_parameter_login.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w - 2025-10-14 V2/projecr_control/user_parameter_login.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w -2025-10-11 V1/UIprogram/Icontrol.ui" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w -2025-10-11 V1/UIprogram/Icontrol.ui" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w -2025-10-11 V1/UIprogram/config9.ui" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w -2025-10-11 V1/UIprogram/config9.ui" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w -2025-10-11 V1/build/1000W上位机-V1/1000W上位机-V1.pkg" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w -2025-10-11 V1/build/1000W上位机-V1/1000W上位机-V1.pkg" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w -2025-10-11 V1/build/1000W上位机-V1/Analysis-00.toc" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w -2025-10-11 V1/build/1000W上位机-V1/Analysis-00.toc" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w -2025-10-11 V1/build/1000W上位机-V1/EXE-00.toc" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w -2025-10-11 V1/build/1000W上位机-V1/EXE-00.toc" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w -2025-10-11 V1/build/1000W上位机-V1/PKG-00.toc" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w -2025-10-11 V1/build/1000W上位机-V1/PKG-00.toc" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w -2025-10-11 V1/build/1000W上位机-V1/PYZ-00.pyz" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w -2025-10-11 V1/build/1000W上位机-V1/PYZ-00.pyz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w -2025-10-11 V1/build/1000W上位机-V1/base_library.zip" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w -2025-10-11 V1/build/1000W上位机-V1/base_library.zip" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w -2025-10-11 V1/dist/1000W上位机-V1.exe" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w -2025-10-11 V1/dist/1000W上位机-V1.exe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w -2025-10-11 V1/interface_Py/ui_Icontrol_interface.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w -2025-10-11 V1/interface_Py/ui_Icontrol_interface.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../1000w -2025-10-11 V1/projecr_control/user_parameter_login.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../1000w -2025-10-11 V1/projecr_control/user_parameter_login.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ceshi/project/serial_control.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../ceshi/project/serial_control.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../single_tect/py_project/maininterface.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../single_tect/py_project/maininterface.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 1
+}]]></component>
+  <component name="ProjectId" id="390HyGGSbs9Rat8ZLn1cZOgI0Oy" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/ZMI_ZJH755/PyCharmMiscProject/300W-test/ui_designer"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-7e47963ff851-f0eec537fc84-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.23892.515" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="9b4e3dad-c193-40ae-895a-6596a85d3c99" name="更改" comment="" />
+      <created>1769826323825</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1769826323825</updated>
+    </task>
+    <servers />
+  </component>
+</project>
